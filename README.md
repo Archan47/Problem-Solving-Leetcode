@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0007-reverse-integer) |
 | [0227-basic-calculator-ii](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0412-fizz-buzz) |
@@ -546,4 +547,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1013-fibonacci-number](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/1013-fibonacci-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Archan47/Problem-Solving-Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
